@@ -1,0 +1,252 @@
+[
+    {
+        "question":  "Choose the correct one about the sources of the revenue of Village Panchayats\n1) Profession tax\n2) General Property tax\n3) Taxes on Land\n4) Taxes on Animals and Vehicles",
+        "options":  [
+                        "1, 2, 3 only",
+                        "2, 3, 4 only",
+                        "1, 3, 4 only",
+                        "All the above"
+                    ],
+        "answer":  "D"
+    },
+    {
+        "question":  "Statement 1: \"e-Sushrut Clinic\" has been developed as a Hospital Management Information System software for small medical centers.\nStatement 2: This software was developed by IIT Kanpur.",
+        "options":  [
+                        "Both are incorrect",
+                        "Only 1 is correct",
+                        "Only 2 is correct",
+                        "Both are correct"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "Where was the India Global Education Summit 2026 held? / இந்திய உலகளாவிய கல்வி மாநாடு -2026 நடைபெற்ற இடம் எது?",
+        "options":  [
+                        "Chennai Trade Centre / சென்னை வர்த்தக மையம்",
+                        "Kalaivanar Arangam, Chennai / கலைவாணர் அரங்கம், சென்னை",
+                        "Nandambakkam / நந்தம்பாக்கம்",
+                        "CODISSIA, Coimbatore / கோயம்புத்தூர் கொடிசியா"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "Match the Following / பொருத்துக.\na) Idhayam Kaapom Thittam / இதயம் காப்போம் திட்டம் - 1) Prevention of sudden cardiac arrest / திடீர் மாரடைப்பு\nb) Padhum Padhu Kappom Thittam / பாதம் பாதுகாப்போம் திட்டம் - 2) Early detection of diabetic foot ulcers / நீரிழிவு கால் புண்களை முன்கூட்டியே கண்டறிதல்\nc) Palli Sirar Kannoli Kappom Thittam / பள்ளி சிறார் கண்ணொளி காப்போம் திட்டம் - 3) Screening school children for refractive errors / பள்ளி மாணவர்களின் பார்வைக் குறைபாடுகளைப் பரிசோதித்தல்\nd) Nadappom Nalam Peruvom / நடப்போம் நலம் பெறுவோம் - 4) Promoting 8 km health walk pathways / 8 கி.மீ நடைப்பயிற்சி பாதைகளை ஊக்குவித்தல்",
+        "options":  [
+                        "2 1 3 4",
+                        "2 3 4 1",
+                        "3 1 4 2",
+                        "3 1 2 4"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "Choose the not matched one about the various names of New Agricultural strategy / புதிய வேளாண் யுத்தி அழைக்கப்பட்ட பெயர்களில் பொருந்தாததைத் தேர்க.",
+        "options":  [
+                        "Seed - fertilizer - water technology / விதை - உரங்கள்- தண்ணீர் தொழில்நுட்பம்",
+                        "Green Revolution / பசுமைப்புரட்சி",
+                        "New Agricultural Technology / புதிய வேளாண் தொழில்நுட்பம்",
+                        "National Revolution / தேசியப்புரட்சி"
+                    ],
+        "answer":  "D"
+    },
+    {
+        "question":  "Assertion: Inflation is the boon to the entrepreneurs whether they are manufacturers, traders\nReason: They experience windfall gains as the prices of their inventories (stocks) suddenly go up.",
+        "options":  [
+                        "Assertion and reason are true, reason is the correct explanation of assertion",
+                        "Assertion and reason are true, reason is not the correct explanation of assertion",
+                        "Assertion is true and reason is false",
+                        "Assertion is false and reason is true"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "Which software is used for capturing the Cause of Death data according to ICD-10? / ICD-10 அடிப்படையில் இறப்புக்கான காரணத்தைப் பதிவு செய்யப்ப பயன்படுத்தப்படும் மென்பொருள் எது?",
+        "options":  [
+                        "PICME 3.0 Portal / பிக்மி 3.0 வலைத்தளம்",
+                        "e-Mortality Software integrated with the Civil Registration System / குடிமக்கள் பதிவு அமைப்புடன் ஒருங்கிணைக்கப்பட்ட மென்பொருள்",
+                        "IHIP Portal / IHIP வலைத்தளம்",
+                        "TNHMIS-ISMR Application / TNHMIS-ISMR"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "Which of the following programme was launched in 2014, to improve quality of life of children? / குழந்தைகளின் வாழ்க்கைத் தரத்தை மேம்படுத்துவதற்காக 2014 ஆம் ஆண்டு தொடங்கப்பட்ட திட்டம் எது?",
+        "options":  [
+                        "Rashtriya Bal Swasthya Karyakram / ராஷ்ட்ரிய பால் ஸ்வஸ்திய கார்யக்ரம்",
+                        "Rashtriya Kishor Swasthya Karyakram / ராஷ்ட்ரிய கிஷோர் ஸ்வஸ்திய கார்யக்ரம்",
+                        "Janani Shishu Suraksha Karyakram / ஜனனி சிசு சுரக்ஷா கார்யக்ரம்",
+                        "Janani Suraksha Yojana / ஜனனி சுரக்ஷா யோஜனா"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "What is the interest subsidy provided to MSME exporters under the NIRYAT PROTSAHAN scheme? / NIRYAT PROTSAHAN திட்டத்தின் கீழ் ஏற்றுமதியாளர்களுக்கு வழங்கப்படும் வட்டி மானியம் எவ்வளவு?",
+        "options":  [
+                        "2%",
+                        "2.5%",
+                        "2.75%",
+                        "3.5%"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "A large reserve stock of food grain was built up by the government through buying the surplus food grain from the farmers and storing in which warehouse?",
+        "options":  [
+                        "Food Corporation of India",
+                        "Agriculture Product Market committee",
+                        "Public distribution Corporation",
+                        "Agriculture input Market"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "Consider the following statements regarding special education initiatives:\n1) KGBV operates residential schools and girls\u0027 hostels in educationally backward districts.\n2) Nalam Naadi App helps in early identification and support of Children with Special Needs.\nWhich is/are correct?",
+        "options":  [
+                        "1 only",
+                        "2 only",
+                        "1 and 2",
+                        "Neither 1 nor 2"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "Consider the following statements regarding the 7th Tamil Nadu State Finance Commission:\n1) The 7th Tamil Nadu State Finance Commission was constituted in May 2025.\n2) Retired IAS officer K. Allauddin was appointed as its Chairman.\n3) The Commission was initially required to submit its report by 31 August 2026.\n4) The recommendations of the Commission are to be implemented for five years from 1 April 2027.\nWhich of the above statements are correct?",
+        "options":  [
+                        "1 and 2 only",
+                        "1, 2 and 3 only",
+                        "2, 3 and 4 only",
+                        "1, 2, 3 and 4"
+                    ],
+        "answer":  "D"
+    },
+    {
+        "question":  "Choose the incorrect Pair in the following: / கீழ்க்காண்பனவற்றுள் தவறான இணையைத் தேர்ந்தெடுக்க:",
+        "options":  [
+                        "Taxes Levied and Collected by the union but Assigned to the States - Article 269 / மத்திய அரசு விதித்து, வசூலித்து மாநிலங்களுக்கு ஒதுக்குவது - விதி 269",
+                        "Duties levied by the Union but collected and Appropriated by the states - Article 268 / மத்திய அரசு விதித்து, மாநில அரசு வசூலித்து பயன்படுத்துவது - விதி 268",
+                        "Taxes which are Levied and Collected by the Union but which may be Distributed between the Union and the States - Article 270 and 272 / மத்திய அரசு விதித்து, வசூலித்து மாநிலங்களுக்கும், யூனியன்களுக்கும் பகிர்ந்தளிப்பது - விதி 270 (ம) விதி 272",
+                        "Provide grants to states from consolidated fund of India - Article 278 / இந்திய தொகுப்பு நிதியிலிருந்து மாநிலங்களின் தேவைக்கேற்ப மானியம் வழங்குவது - விதி 278"
+                    ],
+        "answer":  "D"
+    },
+    {
+        "question":  "Which is the first state to employ differently abled persons in the Mahatma Gandhi National Rural Employment Guarantee Scheme? / மகாத்மா காந்தி தேசிய ஊரக வேலை உறுதித் திட்டத்தில், மாற்றுத் திறனாளிகளை பணியமர்த்திய முதல் மாநிலம் எது?",
+        "options":  [
+                        "Kerala / கேரளா",
+                        "Tamilnadu / தமிழ்நாடு",
+                        "Gujarat / குஜராத்",
+                        "Karnataka / கர்நாடகா"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "Assertion: Chennai is called as Detroit of Asia\nReason: Both domestic and foreign companies meet the spare parts manufacturing requirement for All companies.",
+        "options":  [
+                        "Assertion and reason are true, reason is the correct explanation of assertion",
+                        "Assertion and reason are true, reason is not the correct explanation of assertion",
+                        "Assertion is true and reason is false",
+                        "Assertion is false and reason is true"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "Consider the following statements regarding the Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS):\n1) It was implemented on September 15, 2006.\n2) It has been structured with specific installment distributions and nutrition kits under the revised schedule and PMMVY 2.0 co-branding.\n3) It aims to compensate for loss of income during motherhood and reduce IMR and MMR.\nWhich of the statements given above is/are correct?",
+        "options":  [
+                        "1 and 2 only",
+                        "2 and 3 only",
+                        "1 and 3 only",
+                        "1, 2 and 3"
+                    ],
+        "answer":  "D"
+    },
+    {
+        "question":  "Under Land ceiling act, What is the reason for determining the extent of lands is a problematic task?",
+        "options":  [
+                        "Lands were mostly owned by a few.",
+                        "Non-uniformity of land quality",
+                        "Not being able to provide irrigation facilities to the land",
+                        "Land cannot be properly maintained"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "Which five year Plan described by the above statements?\n1) It aimed to double the per capita income of India in the next 10 years.\n2) An objective of it aimed to reduce the poverty ratio to 15% by 2012.",
+        "options":  [
+                        "Ninth Five Year Plan",
+                        "Tenth Five year Plan",
+                        "Eleventh Five year Plan",
+                        "Twelfth Five year Plan"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "Which State Government officially signed a Memorandum of Understanding (MoU) with the Union Government for the implementation of Jal Jeevan Mission (JJM) 2.0? / ஜல் ஜீவன் மிஷன் 2.0 திட்டத்தின் நீட்டிக்கப்பட்ட செயலாக்க காலத்துக்கான புரிந்துணர்வு ஒப்பந்தத்தை ஒன்றிய ஜல் சக்தி துறையுடன் மேற்கொண்டுள்ள மாநில அரசு எது?",
+        "options":  [
+                        "Manipur / மணிப்பூர்",
+                        "Mizoram / மிசோரம்",
+                        "Tamil Nadu / தமிழ்நாடு",
+                        "Goa / கோவா"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "Consider the following statements:\n1) The Directorate of Private Schools acts as the State Nodal Agency for the RTE Act, 2009.\n2) The Tamil Nadu Tamil Learning Act, 2006 makes Tamil compulsory from Classes I to X, including CBSE and ICSE schools.\nWhich is/are correct?",
+        "options":  [
+                        "1 only",
+                        "2 only",
+                        "1 and 2",
+                        "Neither 1 nor 2"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "Choose the correct one about the recent employment Trends\n1) Increasing self-employment\n2) Growth in part-time employment\n3) Firms using fewer full-time employees",
+        "options":  [
+                        "1 and 2",
+                        "2 and 3",
+                        "1 and 3",
+                        "All the above"
+                    ],
+        "answer":  "D"
+    },
+    {
+        "question":  "Match the following (Steel Industry) / பொருத்துக. (எஃகு ஆலை)\na) Rourkela / ரூர்கேலா - 1) Russian Government / ரஷ்யா அரசு\nb) Vishakhapatnam / விசாகப்பட்டினம் - 2) England Government / இங்கிலாந்து அரசு\nc) Durgapur / துர்காபூர் - 3) Germany government / ஜெர்மனி அரசு\nd) Vijay Nagar / விஜய் நகர் - 4) Indian Government / இந்திய அரசு",
+        "options":  [
+                        "3 2 1 4",
+                        "2 3 1 4",
+                        "1 3 2 4",
+                        "2 4 1 3"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "Arrange the chronological order of the following\n1) Land reforms and Abolition of Zamindari\n2) Implementation of Land ceiling in Tamil Nadu\n3) Converting Family as the basic unit of Land ceiling\n4) Right to Property was converted as Legal right",
+        "options":  [
+                        "1, 2, 3, 4",
+                        "1, 2, 4, 3",
+                        "2, 1, 3, 4",
+                        "2, 1, 4, 3"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "1) Vault cash in banks\n2) deposits of commercial banks with Reserve Bank of India\nWhich Money supply was described by the above statements?",
+        "options":  [
+                        "Cash Deposit Ratio",
+                        "Reserve Deposit Ratio",
+                        "Cash Reserve Ratio",
+                        "Statutory Liquidity rate"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "1) It emphasised the development of public sector enterprises in India\n2) It had classified the Industries into three categories\nWhich Industrial Policy denoted by the above Statements?",
+        "options":  [
+                        "Industrial Policy - 1948",
+                        "Industrial Policy - 1956",
+                        "Industrial Policy - 1968",
+                        "Industrial Policy - 1991"
+                    ],
+        "answer":  "B"
+    }
+]

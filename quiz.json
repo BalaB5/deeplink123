@@ -1,13 +1,8 @@
 [
     {
-        "topic":"பன்மை பிழை",
+        "topic":"RSK_Full_Test_Batch_Test",
         "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/RSK_Full_Test_Batch_Test.json",
         "number_of_question":200,
         "duration":60 
-    },{
-        "topic":"Demo பிழை",
-        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/demo",
-        "number_of_question":2,
-        "duration":10 
     }
 ]

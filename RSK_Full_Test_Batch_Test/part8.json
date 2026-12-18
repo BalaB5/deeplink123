@@ -1,0 +1,252 @@
+[
+    {
+        "question":  "If 1³ + 2³ + 3³ + ... + K³ = 44100 then, find 1 + 2 + 3 + ... + K.",
+        "options":  [
+                        "210",
+                        "2210",
+                        "2100",
+                        "441"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "Find compound interest on ₹15,000 for 3 years if the rates of interest are 15%, 20% and 25% for I, II and III years respectively.",
+        "options":  [
+                        "10,875",
+                        "25,875",
+                        "17,250",
+                        "20,875"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "In a recipe making every 1½ cup of rice requires 2¾ cups of water. Express this in the ratio of rice to water.",
+        "options":  [
+                        "1:2",
+                        "3:11",
+                        "6:11",
+                        "3:8"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "The dimensions of a brick are 24 cm × 12 cm × 8 cm. How many such bricks will be required to build a wall of 20 m length, 48 cm breadth and 6 m height?",
+        "options":  [
+                        "25,000",
+                        "20,000",
+                        "30,000",
+                        "22,500"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "Find the missing number\n4, 27, 16, 125, 36, ---, 64",
+        "options":  [
+                        "343",
+                        "256",
+                        "144",
+                        "49"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "Simplify\n(4⁻¹ + 4⁻² + 4⁻³)⁰ × (4⁻¹ + 4⁻² + 4⁻³)¹",
+        "options":  [
+                        "63/19",
+                        "19/63",
+                        "21/64",
+                        "64/21"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "How many rectangles are there in a standard chess board? / சதுரங்கப் பலகையில் மொத்தம் எத்தனை செவ்வகங்கள் உள்ளன?",
+        "options":  [
+                        "204",
+                        "240",
+                        "1296",
+                        "1290"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "Simplify\n(2t² + 7t + 6)/(2t² + 9t + 9) ÷ (t² + 5t + 6)/(3t² + 18t + 27)",
+        "options":  [
+                        "3",
+                        "1",
+                        "2",
+                        "4"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "The average mark of 25 students was found to be 78.4. Later on, it was found that score of 96 was misread as 69. Find the correct mean of the marks.",
+        "options":  [
+                        "77.32",
+                        "79.48",
+                        "78.42",
+                        "78.24"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "A dice is thrown four times and its four different positions are given below:\n[2, 1, 3], [6, 3, 5], [2, 3, 4], [5, 2, 5]\nFind the number on the face opposite to the face showing \u00272\u0027.",
+        "options":  [
+                        "4",
+                        "5",
+                        "6",
+                        "3"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "HCF of a^(m+1), a^(m+2), a^(m+3) is",
+        "options":  [
+                        "a^(m+3)",
+                        "a^(m+2)",
+                        "a^(m+1)",
+                        "a^m"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "In what time, will ₹17,800 amount to ₹19,936 at 6% simple interest per annum?",
+        "options":  [
+                        "4 years",
+                        "3 years",
+                        "2.5 years",
+                        "2 years"
+                    ],
+        "answer":  "D"
+    },
+    {
+        "question":  "If x:y = 2:1, then (x² - y²) : (x² + y²) is",
+        "options":  [
+                        "5:3",
+                        "1:3",
+                        "3:1",
+                        "3:5"
+                    ],
+        "answer":  "D"
+    },
+    {
+        "question":  "D, F, G, H, I and M are sitting in a row. I and M are in the center, and F and D are at the beginning and at the end. G is sitting on the left of D. Then who is sitting on the right of F?",
+        "options":  [
+                        "M",
+                        "I",
+                        "H",
+                        "G"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "Among the residents of a street, 65% speak Tamil, 52% speak Hindi, 40% speak Malayalam, 30% speak both Tamil and Malayalam, 32% speak both Tamil and Hindi, 25% speak both Hindi and Malayalam. If 10% speak languages other than these three languages, then what is the percentage of residents who speak all three languages?",
+        "options":  [
+                        "10%",
+                        "80%",
+                        "90%",
+                        "20%"
+                    ],
+        "answer":  "D"
+    },
+    {
+        "question":  "If A = 6, B = 5, C = 4, D = 3, E = 2, F = 1, then, A × B ÷ D × E + (C + F) is equal to",
+        "options":  [
+                        "A + D",
+                        "A × C",
+                        "B × D",
+                        "B × B"
+                    ],
+        "answer":  "D"
+    },
+    {
+        "question":  "Amutha can weave a saree in 18 days. Anjali is twice as good a weaver as Amutha. If both of them weave together, in how many days can they complete weaving the saree?",
+        "options":  [
+                        "6 days",
+                        "9 days",
+                        "12 days",
+                        "24 days"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "Various positions of a dice are given below. What will be the digit on the face opposite to the face having digit \u00271\u0027?\n[2, 6, 1], [3, 4, 2], [4, 3, 2]",
+        "options":  [
+                        "6",
+                        "5",
+                        "4",
+                        "3"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "In the year 2015, ticket to the world cup of cricket match was ₹1,500. This year the price has been increased by 18%. What is the price of a ticket this year?",
+        "options":  [
+                        "1,580",
+                        "1,700",
+                        "1,770",
+                        "1,800"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "What is the probability of getting more than 4 when a dice is thrown?",
+        "options":  [
+                        "1/2",
+                        "1/3",
+                        "2/3",
+                        "1/6"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "LCM of t² - 13t + 42, t² - 36, (t - 7)³ is",
+        "options":  [
+                        "(t - 6)(t + 6)(t - 7)",
+                        "(t - 6)(t + 6)(t - 7)²",
+                        "(t - 6)(t + 6)(t - 7)³",
+                        "(t - 6)(t + 6)(t - 7)⁴"
+                    ],
+        "answer":  "C"
+    },
+    {
+        "question":  "Compute: (100 - 1)(100 - 2)(100 - 3)...(100 + 1)(100 + 2)(100 + 3) = ?",
+        "options":  [
+                        "0",
+                        "1",
+                        "100",
+                        "1000"
+                    ],
+        "answer":  "A"
+    },
+    {
+        "question":  "Study the following letter-number sequence and answer the question given below:\nE7GBM4NKH2ACZSV3FIJLOQ5PR\nIf every third letter / number starting from the right replaces successive days of the week starting from Monday, which letter will replace Thursday?",
+        "options":  [
+                        "A",
+                        "S",
+                        "F",
+                        "Z"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "Moni is daughter of Sheela. Sheela is wife of my wife\u0027s brother. How is Moni related to my wife?",
+        "options":  [
+                        "Cousin",
+                        "Niece",
+                        "Sister",
+                        "Sister-in-law"
+                    ],
+        "answer":  "B"
+    },
+    {
+        "question":  "If the word \"PHONE\" is coded as \"SKRQH\"; How will \"RADIO\" be coded?",
+        "options":  [
+                        "SCGNH",
+                        "VRGNG",
+                        "UDGLR",
+                        "SDHKQ"
+                    ],
+        "answer":  "C"
+    }
+]
