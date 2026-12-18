@@ -1,8 +1,63 @@
 [
     {
-        "topic":"RSK_Full_Test_Batch_Test",
-        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/RSK_Full_Test_Batch_Test.json",
-        "number_of_question":200,
-        "duration":60 
+        "topic":"Part_1_RSK_Full_Test",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/RSK_Full_Test/part1.json",
+        "number_of_question":25,
+        "duration":30 
+    }, {
+        "topic":"Part_2_RSK_Full_Test",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/RSK_Full_Test/part2.json",
+        "number_of_question":25,
+        "duration":30 
+    }, {
+        "topic":"Part_3_RSK_Full_Test",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/RSK_Full_Test/part3.json",
+        "number_of_question":25,
+        "duration":30
+    }, {
+        "topic":"Part_4_RSK_Full_Test",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/RSK_Full_Test/part4.json",
+        "number_of_question":25,
+        "duration":30
+    }, {
+        "topic":"Part_5_RSK_Full_Test",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/RSK_Full_Test/part5.json",
+        "number_of_question":25,
+        "duration":30
+    }, {
+        "topic":"Part_6_RSK_Full_Test",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/RSK_Full_Test/part6.json",
+        "number_of_question":25,
+        "duration":30
+    }, {
+        "topic":"Part_7_RSK_Full_Test",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/RSK_Full_Test/part7.json",
+        "number_of_question":25,
+        "duration":30
+    }, {
+        "topic":"Part_8_RSK_Full_Test",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/RSK_Full_Test/part8.json",
+        "number_of_question":25,
+        "duration":30
+    }, {
+        "topic":"Part_1_Toppers_2_0_Test_01",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/Toppers_2_0_Test_01/part1.json",
+        "number_of_question":25,
+        "duration":30
+    }, {
+        "topic":"Part_2_Toppers_2_0_Test_01",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/Toppers_2_0_Test_01/part2.json",
+        "number_of_question":25,
+        "duration":30
+    }, {
+        "topic":"Part_3_Toppers_2_0_Test_01",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/Toppers_2_0_Test_01/part3.json",
+        "number_of_question":25,
+        "duration":30
+    }, {
+        "topic":"Part_4_Toppers_2_0_Test_01",
+        "quiz":"https://raw.githubusercontent.com/BalaB5/deeplink123/refs/heads/main/Toppers_2_0_Test_01/part4.json",
+        "number_of_question":25,
+        "duration":30
     }
 ]
